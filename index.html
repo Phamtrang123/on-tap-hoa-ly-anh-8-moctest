@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>English 8 Revision Tests</title>
+<meta name="claude:search" content="An English 8 revision quiz built from mock tests 1, 2 and 4. Students answer multiple-choice and writing questions, submit for an automatic score and read Vietnamese corrections.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2230;--mute:#5d6475;--line:#d8dbe3;--red:#8e1220;--ok:#17703d;--bad:#c0242f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14171f;--card:#1d212c;--ink:#e8eaf0;--mute:#a2a9b9;--line:#343a49;--ok:#5ccf8a;--bad:#ff7a83;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#14171f;--card:#1d212c;--ink:#e8eaf0;--mute:#a2a9b9;--line:#343a49;--ok:#5ccf8a;--bad:#ff7a83;color-scheme:dark}
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Be Vietnam Pro',system-ui,sans-serif}
+header{background:#8e1220;color:#fff;padding:28px 16px}.w{max-width:760px;margin:auto}h1{margin:0;font-weight:800;font-size:1.8rem}header p{margin:4px 0 0}
+main{padding:16px 16px 100px}input[type=text]{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.f{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:6px 12px}
+button.on,button.go{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+h2{color:var(--ink);border-bottom:3px solid var(--red);font-size:1.15rem;margin:28px 0 12px}
+.q,.p{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;margin:10px 0}.p{border-left:4px solid var(--red)}
+label.o{display:block;padding:5px 8px;border:1px solid transparent;border-radius:6px}label.r{border-color:var(--ok)}label.x{border-color:var(--bad)}
+.e{margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}.ok{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}
+footer{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--red);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}footer .w{display:flex;gap:10px;align-items:center;justify-content:space-between}
+</style></head><body>
+<header><div class="w"><h1>English 8 · Revision tests 1, 2 &amp; 4</h1><p>Mock tests for practice. You can try as many times as you like.</p></div></header>
+<main class="w"><label>Your name<input type="text" id="nm" placeholder="Type your full name"></label>
+<div class="f" id="ft"></div><div class="f" id="fs"></div>
+<label><input type="checkbox" id="sh"> Shuffle answer choices each attempt</label><div id="list"></div></main>
+<footer><div class="w"><span id="st" role="status"></span><button class="go" id="go"></button></div></footer>
+<script>
+const P={
+'1c':"Viet Nam is a multi-ethnic country with 54 ethnic groups. The Viet (Kinh) people account (15)___ about 85% of the population, while the other 53 groups live mostly in the mountainous regions. Each ethnic group has its own (16)___ culture, language, and traditional costumes. For example, many groups in the northern highlands live in stilt houses and hold colourful festivals to celebrate the new harvest. People in these communities are very friendly and hospitable. During festivals, they often sing folk songs and (17)___ together to the sound of gongs and bamboo flutes. Preserving these cultural values helps keep Viet Nam's heritage rich and (18)___.",
+'1r':"In many Vietnamese families, sharing meals is an important tradition. It is not only a time to enjoy food but also an opportunity for family members to talk and spend time together. Vietnamese people have some special rules when eating with others.<br><br>Before a meal, younger family members often invite older people to start eating first. This is a way to show respect. People usually wait until everyone is seated before they begin. When using chopsticks, they should not stick them upright in a bowl of rice because this action is <u>associated with</u> funeral customs. They should also avoid making loud noises while eating.<br><br>During a meal, family members often share dishes and use serving spoons to take food. Guests are sometimes offered the best dishes to make them feel welcome. These customs may seem unusual to visitors, but they show kindness and consideration. Learning <u>them</u> helps people understand Vietnamese culture and behave politely when having meals with Vietnamese families.",
+'2c':"<b>Communal House (Rong House)</b><br>The Rong House can only be found in villages to the north of the Central Highlands, especially in Gia Lai and Kon Tum provinces. It is a large, imposing, beautifully decorated stilt house built (15)___ the middle of the village. It is where community activities take place, meetings, wedding ceremonies, or praying ceremonies. It is also the place for reception of guests. The Rong House of each ethnic group has its own architectural style, design, and decor. Yet there are shared (16)___. In the village, it is often the biggest house roofed with yellow-dried thatch leaves and having 8 big wood columns. The rafters are decorated with patterns of bright colours, depicting religious scenes, legendary stories about ancient heroes, stylized animals, and other familiar things of the village life. The most (17)___ of the decor of the Rong House is the image of the brilliant God of Sun. The Rong House is (18)___ of the culture of Central Highlanders, an age-old and stable culture. The bigger the house, the wealthier the village is. It is a pride of the whole village.",
+'2r':"Many traditional Vietnamese games are still played today, especially during festivals or Tet holiday. These games reflect the creativity, teamwork, and customs of Vietnamese people.<br>One popular game is <i>bamboo dancing</i>, which is often performed at ethnic festivals. Players must jump between moving bamboo sticks without getting their feet caught. <u>It</u> requires both speed and rhythm.<br>Another traditional game is <i>hide and seek</i>, which is popular among children. Besides fun, these games also teach cooperation and improve physical skills. In many villages, elders encourage children to play these games instead of spending too much time on phones or computers. Traditional games help <u>maintain</u> cultural identity and family bonds.",
+'4c':"<b>Virtual tour: exploring Vietnamese ethnic villages!</b><br>Dear Students,<br>Join us for an exciting virtual tour that will take you to remote villages of various (15)___ minorities in Viet Nam. This unique experience will allow you to discover their fascinating ways of life and rich heritage from the comfort of your home. During the tour, you will see how traditional houses (16)___ built and learn about their unique farming practices. We will explore the vibrant colours of their festival costumes and hear about their (17)___ music. You can also ask questions about their daily routines, for example, \"Could you tell me what special food is eaten (18)___ their festivals?\" Our expert guide will be there to answer all your questions. This is a chance to learn about these cultures as deeply possible. Register now!",
+'4r':"<b>Gift-giving customs in Viet Nam</b><br>Gift-giving is important in Viet Nam because of the significance of interpersonal relationships in Vietnamese culture.<br>First and foremost, do not encourage corruption. There is a clear cut between gift-giving and bribery. Nevertheless, it is common in Viet Nam for <u>exchanging</u> small gifts on certain occasions such as anniversaries, Tet holidays... to express respect, love, appreciation, or gratitude.<br>Gift-giving customs depend on the context. If <u>it</u> is a private gift for one Vietnamese partner you should give the gift at a private occasion. If you have a gift for the whole office or company, you should give it after the business meeting with the whole office employee.<br>Do not wrap a gift in black paper because this color is unlucky and associated with funerals in Viet Nam. Gifts that symbolize cutting such as scissors, knives, and other sharp objects should be avoided because they mean the cutting of the relationship.<br>Vietnamese may or may not open these gifts when they are received; leave the option to them. You will also receive gifts and should defer to your host as to whether you should open them when receiving or not. Regardless of when it is opened or what it is, profuse thanks are always appropriate."};
+const Q=[];let T;
+const m=(n,q,o,a,e)=>Q.push({t:T,n,q,o:o.split('|'),a,e});
+const w=(n,q,a,e,pre)=>Q.push({t:T,n,q,a:a&&a.split('|'),e,pre});
+const gap=(n,o,a,e)=>m(n,'Blank ('+n+')',o,a,e);
+const ARR=(n,intro,a,b,c,o,k,e)=>m(n,`Best order: ${intro}<br>a. ${a}<br>b. ${b}<br>c. ${c}`,o,k,e);
+const MA="On the festival night, children carry their lanterns through the streets and watch exciting lion dances.",MB="Before the festival, parents often buy or make colourful lanterns for their children.",MC="After watching the performances, families enjoy mooncakes and tea together.",MI="The Mid-Autumn Festival is special for Vietnamese children. Families celebrate it with many activities.";
+T=1;
+m(9,'How ___ sugar do you need for your tea, Mum? – A little!','many|much|often|far',1,'Sugar không đếm được → How much.');
+m(10,"We have a ___ every New Year's Day.",'family reunion|martial arts|chase away|table manners',0,'family reunion: sum họp gia đình.');
+m(11,"Hoa is having dinner with a Vietnamese family for the first time. “What should I do?”",'You should start eating before everyone else.|You should wait for the older people to start eating.|You shouldn’t use chopsticks.|You should talk loudly during the meal.',1,'Chờ người lớn ăn trước là phép lịch sự.');
+m(12,'Find the mistake: <u>The</u> blue and orange <u>are</u> one of <u>the most</u> meaningful colors <u>that</u> I am having.','The|are|the most|that',0,'Nói về màu nói chung không dùng “the”. (Câu gốc viết chưa tự nhiên.)');
+m(13,'OPPOSITE: From the mountain top, we can <u>overlook</u> the whole village below.','see from above|observe carefully|ignore|view',1,'Đáp án theo bài đã chấm. Câu này dễ gây tranh cãi: overlook còn có nghĩa “bỏ qua” (= ignore).');
+m(14,'A sign shows trees and an axe, crossed out. It means:','You must cut down the trees.|You can cut down the trees.|You mustn’t cut down the trees.|You should cut down the trees.',2,'Biển cấm → mustn’t.');
+gap(15,'in|to|of|for',3,'account for: chiếm (tỉ lệ).');
+gap(16,'unique|separated|individual|single',0,'its own unique culture: văn hóa độc đáo riêng.');
+gap(17,'dances|dance|are dancing|danced',1,'they often sing and dance (song song).');
+gap(18,'diversity|diversify|diverse|diversification',2,'rich and + tính từ → diverse.');
+m(19,'What is the passage mainly about?','The Importance of Eating Healthy Food|Some Rules for Eating Politely in Vietnam|Popular Dishes in Vietnamese Families|The Changes in Vietnamese Family Life',1,'Cả bài nói về phép lịch sự khi ăn.');
+m(20,'“associated with” is CLOSEST in meaning to','related to|different from|interested in|worried about',0,'associated with = related to (liên quan đến).');
+m(21,'“them” in paragraph 3 refers to','these customs|dishes|Vietnamese families|family members',0,'Learning them = học các phong tục này.');
+m(22,'Which is NOT TRUE?','Younger family members often invite older people to eat first.|People should begin eating when everyone is seated.|Guests may be offered the best dishes during a meal.|Using serving spoons is considered impolite in Vietnamese meals.',3,'Bài nói gia đình thường dùng thìa chung để lấy thức ăn.');
+ARR(23,'Having meals together is a Vietnamese family tradition. Family members should follow some rules.','Finally, everyone thanks the person who prepared the meal.','Before eating, younger people usually invite the older members to start first.','During the meal, people share dishes and use serving spoons to take food.','b – c – a|a – b – c|c – a – b|b – a – c',0,'Before → During → Finally.');
+ARR(24,MI,MA,MB,MC,'a – b – c|b – c – a|b – a – c|c – a – b',2,'Trước lễ → đêm hội → sau khi xem.');
+w(25,'He’s so ___ about his performance at school. (DEPRESS)','depressed','Sau “so” cần tính từ; tả cảm xúc dùng -ed. Chú ý 2 chữ s.');
+w(26,'The children looked at the folk artists with great ___. (ADMIRE)','admiration','Sau tính từ great cần danh từ.');
+w(27,'Children should talk ___ to their grandparents and elders. (RESPECT)','respectfully','Bổ nghĩa cho talk → trạng từ (2 chữ l).');
+w(28,'Teenagers sometimes get addicted to ___ to their phones. (GLUE)','being glued','be glued to = dán mắt vào. Sau “to” là V-ing bị động: being glued. Bản chữa ghi “gluing” có vẻ chưa đúng, nên hỏi lại giáo viên.');
+w(29,'It takes farmers 5 hours to finish their work on farms.<br>→ Farmers spend','5 hours finishing their work on farms|five hours finishing their work on farms','spend + thời gian + V-ing.','Farmers spend');
+w(30,'It is necessary for Hoa to work hard for the final exam.<br>→ Hoa should','work hard for the final exam','should + V nguyên mẫu.','Hoa should');
+w(31,'Although Lan is a hard-working student, she sometimes fails the exam.<br>→ Lan is','a hard working student but she sometimes fails the exam','Although … → …, but …','Lan is');
+w(32,"There aren't many students in the school library today.<br>→ There are only",'a few students in the school library today','Đếm được số nhiều → a few.','There are only');
+T=2;
+m(9,'You can get ___ information if you go to the museum with me.','a lot of|many|a|any',0,'information không đếm được → a lot of.');
+m(10,'Organising the festivals is one way for us to ___ our traditions.','break|release|maintain|pray',2,'maintain traditions: giữ gìn truyền thống.');
+m(11,'“What should I wear when visiting a pagoda?”','You should make a lot of noise.|You should wear polite and comfortable clothes.|You shouldn’t take off your shoes.|You should run around the pagoda.',1,'Đi chùa mặc lịch sự.');
+m(12,'Find the mistake: There <u>are</u> two types <u>of</u> common <u>diseases</u>; the most common type is <u>the</u> flu.','are|of|diseases|the',3,'Đáp án theo bài đã chấm. Thực ra “the flu” cũng đúng trong tiếng Anh.');
+m(13,'OPPOSITE: …are called ethnic <u>minority</u> people.','smallest|much|majority|little',2,'minority (thiểu số) ≠ majority (đa số).');
+m(14,'Sign: “Caution – Floor slippery when wet”','It’s wet and slippery, so be careful when coming into this place.|You can play football here.|Throw wastepaper into the right place.|You mustn’t sleep here.',0,'Cảnh báo sàn trơn.');
+gap(15,'on|at|in|under',2,'in the middle of: ở giữa.');
+gap(16,'designs|cultures|customs|features',3,'shared features: đặc điểm chung.');
+gap(17,'distinguished|distinction|distinctive|distinctly',2,'the most distinctive: nét đặc trưng nhất.');
+w(18,'Blank (18): a / an / the / x — không tính điểm',null,'Đề có vẻ in thiếu từ (ví dụ “a symbol of”), nên không lựa chọn nào tạo thành câu đúng.');
+m(19,'What is the passage mainly about?','The importance of modern games for children.|Some traditional Vietnamese games and their benefits.|Popular festivals in Vietnamese villages.|The differences between indoor and outdoor games.',1,'Bài nói về trò chơi dân gian và lợi ích.');
+m(20,'“It” refers to','bamboo dancing|bamboo stick|festival|speed',0,'Múa sạp cần tốc độ và nhịp điệu.');
+m(21,'“maintain” is OPPOSITE in meaning to','lose|keep|preserve|continue',0,'maintain (duy trì) ≠ lose.');
+m(22,'Which is NOT TRUE?','Bamboo dancing requires speed and rhythm.|Hide and seek is popular among children.|Traditional games can help strengthen family bonds.|Elders encourage children to spend more time on phones and computers.',3,'Người lớn khuyến khích chơi trò dân gian thay vì dùng điện thoại.');
+ARR(23,MI,MA,MB,MC,'a – b – c|b – c – a|b – a – c|c – a – b',2,'Trước lễ → đêm hội → sau khi xem.');
+ARR(24,'My family has a special custom on ancestors’ death anniversaries.','After that, we prepare traditional dishes and place them on the altar.','Finally, all family members gather and have a meal together.','First, we clean the family altar and arrange fresh flowers on it.','a – b – c|c – a – b|b – c – a|a – c – b',1,'First → After that → Finally.');
+w(25,'I found it ___ to join sports activities at school. (ENJOY)','enjoyable','find it + tính từ.');
+w(26,'The population of Viet Nam contains a rich ___ of ethnic groups. (DIVERSE)','diversity','a rich + danh từ.');
+w(27,'The lanterns were hung ___ across the street. (DECORATION)','decoratively','Trạng từ là decoratively, không phải “decorationally”.');
+T=4;
+m(9,'I couldn’t find ___ apples in the market, so I bought ___ pears.','any / any|any / some|some / a|some / much',1,'Phủ định dùng any, khẳng định dùng some.');
+m(10,'The Vietnamese often prepare ___ to worship their ancestors during Tet.','offerings|lanterns|customs|longevities',0,'offerings: đồ cúng.');
+m(11,'“Is it important to worship ancestors in your culture?”','Yes, it is an important tradition in many families.|No, people never do that anymore.|I don’t like traditional culture.|It is only for entertainment.',0,'Trả lời đúng và lịch sự.');
+m(12,'Find the mistake: Hoa need <u>a</u> sticky rice <u>to make</u> xoi dua, <u>but</u> there <u>isn’t</u> any left.','a|to make|but|isn’t',0,'sticky rice không đếm được → some. (Đề còn thiếu s: Hoa needs.)');
+m(13,'OPPOSITE: Good <u>table manners</u> are highly valued.','rude behavior|polite behavior|eating habits|cooking style',0,'good table manners ≠ rude behavior.');
+m(14,'Sign: “Danger – Beware of dog”','Take the dog for a walk.|Be careful with the dog.|Don’t feed the dog.|Play with the dog.',1,'beware of = cẩn thận với.');
+gap(15,'major|rural|ethnic|city',2,'ethnic minorities: dân tộc thiểu số.');
+gap(16,'are|were|is|was',0,'houses số nhiều, hiện tại bị động → are built.');
+gap(17,'tradition|traditional|traditionally',1,'Trước danh từ music cần tính từ. (Đề in trùng “traditional” ở B và C.)');
+gap(18,'for|with|during|at',2,'during their festivals: trong lễ hội.');
+m(19,'What is the passage mainly about?','The importance of giving expensive gifts.|Types of gifts people receive on special occasions.|Some important rules and customs of gift-giving in Viet Nam.|Differences between Viet Nam and other countries.',2,'Bài nói về quy tắc tặng quà.');
+w(20,'“it” refers to: gift-giving custom / context / private occasion / office — không tính điểm',null,'“it” chỉ món quà (the gift), không có trong 4 lựa chọn. Hãy hỏi giáo viên.');
+m(21,'“exchanging” is CLOSEST in meaning to','giving and receiving|buying and selling|keeping and saving|choosing and preparing',0,'exchange gifts = tặng và nhận quà.');
+m(22,'Which is NOT true?','Gift-giving is a good way of strengthening relationships.|Gifts for your partners should be given at private occasions.|You should avoid giving anything sharp.|It is rude not to open the gift in front of the giver.',3,'Người Việt có thể mở quà ngay hoặc không.');
+ARR(23,'Teenagers should develop healthy habits. They can follow some simple steps.','Finally, they should get enough sleep.','First, they should eat healthy food and drink enough water.','They should also do exercise regularly.','b – c – a|a – b – c|c – a – b|b – a – c',0,'First → also → Finally.');
+ARR(24,'Teenagers often have a busy school life. They need to manage their time.','They should also make time for hobbies to relax.','First, they should make a daily study plan.','Finally, they can review their work and adjust their plans.','a – c – b|b – a – c|c – b – a|b – c – a',1,'First → also → Finally.');
+w(25,'I felt ___ to help my neighbor prepare the Tet feast. (OBLIGATION)','obliged|obligated','feel obliged to V: thấy có bổn phận.');
+w(26,'Each nation tries to work hard to protect the world ___. (PEACEFUL)','peace|peacefully','world peace: hòa bình thế giới (đáp án chính: peace).');
+w(27,'You must drive ___ on the city roads. (CARE)','carefully','Bổ nghĩa cho drive → trạng từ.');
+w(28,'My father is enthusiastic about ___ TV in his free time. (WATCH)','watching','Sau giới từ dùng V-ing. (Đề in nhầm “her”.)');
+w(29,'Hoa’s family spent 3 days collecting garbage in her neighborhood last week.<br>→ It took','hoas family 3 days to collect garbage in her neighborhood last week|hoas family three days to collect garbage in her neighborhood last week','It took + người + thời gian + to V. Đề in “It takes” là sai thì.','It took');
+w(30,'It is a good idea for Hung to have a balanced life.<br>→ Hung should','have a balanced life','should + V.','Hung should');
+w(31,'Although this exercise was difficult, Hoa still passed the final exam.<br>→ This exercise','was difficult but hoa still passed the final exam|was difficult but hoa passed the final exam','Although … → …, but …','This exercise');
+w(32,'There is not much money in this box.<br>→ There is only','a little money in this box','money không đếm được → There is only a little. (Đề in “There are” là sai.)','There is only');
+
+const S=[['Grammar & vocabulary',9,14],['Cloze',15,18],['Reading',19,22],['Arrangement',23,24],['Word form',25,28],['Rewriting',29,32]];
+const $=i=>document.getElementById(i),ans={},ord={};let ft=0,fs=-1,done=false;
+const norm=s=>(s||'').toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const view=()=>Q.map((q,i)=>({...q,i})).filter(q=>(!ft||q.t==ft)&&(fs<0||(q.n>=S[fs][1]&&q.n<=S[fs][2])));
+const has=q=>q.a!==null&&String(ans[q.i]??'').trim()!=='';
+function right(q){if(q.o)return ans[q.i]===q.a;let v=norm(ans[q.i]);const p=norm(q.pre);if(p&&v.startsWith(p+' '))v=v.slice(p.length+1);return q.a.some(a=>norm(a)===v)}
+function shuffle(){Q.forEach((q,i)=>{if(!q.o)return;const r=q.o.map((_,k)=>k);if($('sh').checked)for(let k=r.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[r[k],r[j]]=[r[j],r[k]]}ord[i]=r})}
+function status(){const v=view().filter(q=>q.a!==null),n=v.filter(has).length;
+$('st').textContent=done?`${$('nm').value.trim()||'Score'}: ${v.filter(right).length} / ${v.length} correct`:`${n} / ${v.length} answered`;$('go').textContent=done?'Try again':'Submit'}
+function render(){let h='',last='';
+for(const q of view()){const si=S.findIndex(s=>q.n>=s[1]&&q.n<=s[2]),key=q.t+'-'+si;
+if(key!==last){last=key;h+=`<h2>Mock test ${q.t}: ${S[si][0]}</h2>`;const p=P[q.t+(si==1?'c':si==2?'r':'')];if(p)h+=`<div class="p">${p}</div>`}
+h+=`<div class="q"><div><b>Question ${q.n}.</b> ${q.q}</div>`;
+if(q.a===null)h+=`<div class="e">${q.e}</div>`;
+else{if(q.o)h+=ord[q.i].map((k,x)=>`<label class="o ${done?(k===q.a?'r':ans[q.i]===k?'x':''):''}"><input type="radio" name="q${q.i}" data-i="${q.i}" value="${k}" ${ans[q.i]===k?'checked':''} ${done?'disabled':''}> ${'ABCD'[x]}. ${q.o[k]}</label>`).join('');
+else h+=`<input type="text" data-i="${q.i}" aria-label="Question ${q.n} answer" autocomplete="off" autocapitalize="off" spellcheck="false" ${done?'disabled':''}>`;
+if(done){const ok=right(q);h+=`<div class="e"><span class="${ok?'ok':'no'}">${ok?'Correct':has(q)?'Incorrect':'Not answered'}</span><br>Answer: <b>${q.o?q.o[q.a]:(q.pre?q.pre+' ':'')+q.a[0]}</b><br>${q.e}</div>`}}
+h+='</div>'}
+if(ft==2)h+='<p>Mock test 2, questions 28–32: not in the photos yet.</p>';
+$('list').innerHTML=h;document.querySelectorAll('#list input[type=text]').forEach(x=>x.value=ans[x.dataset.i]||'');status()}
+function bar(id,items,cur,set){$(id).innerHTML='';items.forEach(([l,v])=>{const b=document.createElement('button');b.textContent=l;if(v===cur())b.className='on';b.onclick=()=>{set(v);bars();render()};$(id).append(b)})}
+function bars(){bar('ft',[['All tests',0],['Mock test 1',1],['Mock test 2',2],['Mock test 4',4]],()=>ft,v=>ft=v);bar('fs',[['All parts',-1],...S.map((s,i)=>[s[0],i])],()=>fs,v=>fs=v)}
+$('list').addEventListener('input',e=>{const x=e.target;ans[x.dataset.i]=x.type=='radio'?+x.value:x.value;status()});
+$('sh').onchange=()=>{shuffle();render()};$('nm').oninput=status;
+$('go').onclick=()=>{if(done){view().forEach(q=>delete ans[q.i]);done=false;shuffle()}else done=true;render();scrollTo(0,0)};
+shuffle();bars();render();
+</script></body></html>
